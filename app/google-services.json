@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753025943854",
+    "project_id": "exclusive-travelsapp",
+    "storage_bucket": "exclusive-travelsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753025943854:android:1778eed635afbae37152bf",
+        "android_client_info": {
+          "package_name": "com.example.exclusivetravels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQU34Qr4edAneUApu2corN72mtu3tCnXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

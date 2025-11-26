@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Exclusive Travels</string>
+    <string name="Search">Search</string>
+    <string name="See_all">See all</string>
+    <string name="Recommended_Destinations">Reccommended</string>
+    <string name="popular_destinations">Popular Destinations</string>
+    <string name="see_all">See All</string>
+    <string name="address_city">Address, city...</string>
+    <string name="location">Location</string>
+    <string name="home">Home</string>
+    <string name="explorer">Explorer</string>
+    <string name="bookmmark">Bookmmark</string>
+    <string name="profile">Profile</string>
+    <string name="title">string</string>
+    <string name="_0">$0</string>
+    <string name="person">/person</string>
+    <string name="address">address</string>
+    <string name="_5">5</string>
+    <string name="todo">TODO</string>
+</resources>
